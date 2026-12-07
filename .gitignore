@@ -1,0 +1,53 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Private study materials
+docs/
+*.pdf
+
+# Generated data
+*.npy
+chunks.json
+embeddings.npy
+
+# AI model files
+*.gguf
+*.safetensors
+.cache/
+models/
+
+# Backup files
+*backup*.py
+
+# Development test scripts
+test_*.py
+
+# Sensitive information
+.env
+.env.*
+.streamlit/secrets.toml
+
+# IDE configuration
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+# Initial development prototypes
+src/chat.py
+src/chunking.py
+src/embeddings.py
+src/pdf_loader.py
+src/rag.py
+src/search.py
